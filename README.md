@@ -26,7 +26,7 @@
 إذا تعطلت قناة، ينتقل إلى نسخة أخرى منها، ولو كانت في اشتراك ثانٍ. ويتعلّم مع الوقت أي المصادر أكثر ثباتاً.
 
 ### 🔴 مباريات جارية الآن
-صفحة واحدة للمنافسات الجارية، تختار منها الرياضة: كرة القدم والسلة والتنس والكريكت والخيل والأولمبياد وغيرها، 21 تصنيفاً. تعرض النتيجة والوقت للبطولات المتوفرة، وزراً يفتح القناة الناقلة إذا وُجدت المباراة في دليل قنواتك.
+صفحة واحدة للمنافسات الجارية، تختار منها الرياضة: كرة القدم والسلة والتنس والكريكت والخيل والأولمبياد وغيرها، 21 تصنيفاً. تعرض النتيجة والوقت للبطولات المتوفرة، والقناة التي تنقلها في اشتراكك لتفتحها بضغطة. وإذا كان اشتراكك لا يرسل جدولاً لقنواته الرياضية، يبحث البرنامج في جداول عامة لأكثر من 40 دولة.
 
 ### ❤️ متابعاتي
 تابع فريقاً أو مسلسلاً أو فيلماً أو ممثلاً أو كلمة. يخبرك البرنامج بموعد المباراة أو الحلقة القادمة، وبالقناة التي تعرضها في اشتراكك.
@@ -62,7 +62,8 @@
 - دليل برامج، وإعادة مشاهدة ما فات للقنوات التي تدعم الأرشيف.
 - حتى 9 قنوات على شاشة واحدة. كل قناة تستهلك اتصالاً من اشتراكك.
 - إكمال المشاهدة من حيث توقفت، وتشغيل الحلقة التالية تلقائياً.
-- اختيار الصوت والترجمة والجودة والسرعة، ومؤقّت نوم، وصورة داخل صورة حيث يدعمها الجهاز.
+- اختيار الصوت والترجمة والجودة والسرعة وحجم الصورة، ومؤقّت نوم، وصورة داخل صورة حيث يدعمها الجهاز.
+- شاشة صغيرة تُبقي القناة تعمل وأنت تعدّل الإعدادات.
 - فتح البث في مشغّل خارجي مثل VLC.
 
 **التسجيل والتنزيل (ويندوز وأندرويد)**
@@ -74,7 +75,7 @@
 - مفضلة، وتذكيرات، وتوصيات من مشاهداتك.
 - رقم سري لقفل المجموعات.
 - نسخة احتياطية لإعداداتك.
-- اشتراكاتك تُحفظ على جهازك.
+- اشتراكاتك تُحفظ على جهازك. يتصل البرنامج بمواقع أخرى لجلب النتائج والجداول العامة والترجمة، دون إرسال بيانات اشتراكك إليها.
 - تحديثات موقّعة على ويندوز: يرفض البرنامج أي تحديث معدَّل.
 
 **اللغات:** الواجهة بالعربية والإنجليزية والصينية المبسّطة، ولغات أخرى كثيرة بترجمة آلية.
@@ -110,6 +111,8 @@
 
 **عندي كود فقط دون عنوان خادم، هل يعمل؟** غالباً لا، لأن هذه الاشتراكات مقفلة على تطبيق البائع. اطلب منه بيانات Xtream أو رابط M3U.
 
+**لماذا لا تظهر قناة لبعض المباريات؟** لأن الجداول لا تغطي كل القنوات. يمكنك عندها البحث باسم القناة من البطاقة نفسها.
+
 **لماذا لا تظهر نتيجة بعض المباريات؟** النتائج متاحة لبطولات محددة. بقية المنافسات تظهر من دليل قنواتك دون نتيجة.
 
 **وجدت خطأ؟** افتح بلاغاً في [Issues](../../issues)، ولا تكتب فيه بيانات اشتراكك.
@@ -132,7 +135,7 @@ Features you will rarely find together in one player:
 If a channel fails, it switches to another copy of it, even one in a second subscription. Over time it learns which sources are the most stable.
 
 ### 🔴 Live now
-One page for events in progress, where you choose the sport: football, basketball, tennis, cricket, horse racing, the Olympics and more, in 21 categories. It shows the score and time for the competitions available, and a button that opens the channel showing the match if it is listed in your TV guide.
+One page for events in progress, where you choose the sport: football, basketball, tennis, cricket, horse racing, the Olympics and more, in 21 categories. It shows the score and time for the competitions available, and the channel in your subscription that is showing it, ready to open with one press. If your subscription sends no schedule for its sports channels, the app looks in public schedules for more than 40 countries.
 
 ### ❤️ Following
 Follow a team, series, film, actor or keyword. The app tells you when the next match or episode is, and which channel in your subscription shows it.
@@ -166,7 +169,8 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 - TV guide, and catch-up for channels that support an archive.
 - Up to 9 channels on one screen. Each channel uses one connection from your subscription.
 - Resume from where you stopped, and play the next episode automatically.
-- Choice of audio, subtitles, quality and speed, a sleep timer, and picture in picture where the device supports it.
+- Choice of audio, subtitles, quality, speed and picture size, a sleep timer, and picture in picture where the device supports it.
+- A small screen that keeps the channel playing while you change the settings.
 - Open the stream in an external player such as VLC.
 
 **Recording and downloading (Windows and Android)**
@@ -178,7 +182,7 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 - Favourites, reminders, and recommendations from what you watch.
 - A PIN to lock groups.
 - A backup of your settings.
-- Your subscriptions are stored on your device.
+- Your subscriptions are stored on your device. The app contacts other sites for scores, public schedules and translation, without sending them your subscription details.
 - Signed updates on Windows: the app refuses any update that has been altered.
 
 **Languages:** the interface is in Arabic, English and Simplified Chinese, with many other languages by machine translation.
@@ -212,10 +216,12 @@ Download the right file from the [releases page](../../releases/latest):
 
 **I only have a code, with no server address. Will it work?** Usually not, because such subscriptions are locked to the seller's app. Ask for Xtream details or an M3U link.
 
+**Why do some matches have no channel?** The schedules do not cover every channel. You can then search by channel name from the same card.
+
 **Why do some matches have no score?** Scores are available for certain competitions. Other events appear from your TV guide without a score.
 
 **Found a bug?** Open a report in [Issues](../../issues), and do not include your subscription details.
 
 ---
 
-<sub>© 2026 Ayman Alshayeb. The Windows version includes [FFmpeg](https://ffmpeg.org) as a separate program under the GNU GPL v3; its licence is installed with the app. Scores come from public ESPN data. All names and trademarks belong to their owners, and this project is not affiliated with them.</sub>
+<sub>© 2026 Ayman Alshayeb. The Windows version includes [FFmpeg](https://ffmpeg.org) as a separate program under the GNU GPL v3; its licence is installed with the app. Scores come from public ESPN data, and public sports schedules from epgshare01.online. All names and trademarks belong to their owners, and this project is not affiliated with them.</sub>
