@@ -100,9 +100,9 @@
 
 | جهازك | الملف |
 |---|---|
-| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.7.3-Setup.exe` |
-| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.7.3.apk` |
-| شاشة LG | `com.manara.tv_1.7.3_all.ipk`، ويحتاج إلى وضع المطوّر |
+| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.7.4-Setup.exe` |
+| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.7.4.apk` |
+| شاشة LG | `com.manara.tv_1.7.4_all.ipk`، ويحتاج إلى وضع المطوّر |
 
 - **ويندوز:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
 - **أندرويد:** اسمح بالتثبيت من هذا المصدر عندما يطلب الجهاز.
@@ -207,9 +207,9 @@ Download the right file from the [releases page](../../releases/latest):
 
 | Your device | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | `Manara-Player-1.7.3-Setup.exe` |
-| Android phone or TV (5 or later) | `Manara-Player-1.7.3.apk` |
-| LG TV | `com.manara.tv_1.7.3_all.ipk`, needs developer mode |
+| Windows 10 or 11 (64-bit) | `Manara-Player-1.7.4-Setup.exe` |
+| Android phone or TV (5 or later) | `Manara-Player-1.7.4.apk` |
+| LG TV | `com.manara.tv_1.7.4_all.ipk`, needs developer mode |
 
 - **Windows:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
 - **Android:** allow installing from this source when the device asks.
