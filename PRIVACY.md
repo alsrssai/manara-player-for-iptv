@@ -23,6 +23,7 @@ Any service the app contacts can see your IP address, as with any website.
 | The interface or subtitles are translated | The text to translate | Google Translate, MyMemory, or the engine you choose |
 | You search for subtitles | The title and language, plus your key or login for that site | OpenSubtitles, SubDL, Wyzie |
 | You turn on speech-to-text with Groq | Short audio clips from what is playing, plus your key | Groq |
+| You choose the demo playlist | A request for the demo videos | Mux, Apple, Internet Archive |
 | You open the connection status page | A request that returns your IP address, country and provider | ipwho.is |
 | The app checks for updates (editions outside the Microsoft Store) | A file request | GitHub |
 
@@ -69,6 +70,7 @@ We will update this page if the app's behaviour changes. Questions: [open an iss
 | ترجمة الواجهة أو الأفلام | النص المطلوب ترجمته | ترجمة Google أو MyMemory أو المحرّك الذي تختاره |
 | البحث عن ترجمة | العنوان واللغة، ومفتاحك أو بيانات دخولك لذلك الموقع | OpenSubtitles وSubDL وWyzie |
 | تشغيل تحويل الكلام إلى نص عبر Groq | مقاطع صوت قصيرة مما يُعرض، ومفتاحك | Groq |
+| اختيار القائمة التجريبية | طلب مقاطع الفيديو التجريبية | Mux وApple وInternet Archive |
 | فتح صفحة حالة الاتصال | طلب يعيد عنوان IP والدولة ومزوّد الإنترنت | ipwho.is |
 | فحص التحديثات (خارج متجر مايكروسوفت) | طلب ملف | GitHub |
 

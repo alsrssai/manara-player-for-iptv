@@ -64,6 +64,8 @@
 - إكمال المشاهدة من حيث توقفت، وتشغيل الحلقة التالية تلقائياً.
 - اختيار الصوت والترجمة والجودة والسرعة وحجم الصورة، ومؤقّت نوم، وصورة داخل صورة حيث يدعمها الجهاز.
 - شاشة صغيرة تُبقي القناة تعمل وأنت تعدّل الإعدادات.
+- محرّك VLC مدمج على أندرويد للأفلام والمسلسلات، يدعم معظم صيغ الفيديو والصوت مثل HEVC وAC3 وDTS.
+- قائمة تجريبية من أفلام مفتوحة، لتجرّب البرنامج قبل إضافة اشتراكك.
 - فتح البث في مشغّل خارجي مثل VLC.
 
 **التسجيل والتنزيل (ويندوز وأندرويد)**
@@ -98,9 +100,9 @@
 
 | جهازك | الملف |
 |---|---|
-| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.7.0-Setup.exe` |
-| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.7.0.apk` |
-| شاشة LG | `com.manara.tv_1.7.0_all.ipk`، ويحتاج إلى وضع المطوّر |
+| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.7.3-Setup.exe` |
+| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.7.3.apk` |
+| شاشة LG | `com.manara.tv_1.7.3_all.ipk`، ويحتاج إلى وضع المطوّر |
 
 - **ويندوز:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
 - **أندرويد:** اسمح بالتثبيت من هذا المصدر عندما يطلب الجهاز.
@@ -171,6 +173,8 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 - Resume from where you stopped, and play the next episode automatically.
 - Choice of audio, subtitles, quality, speed and picture size, a sleep timer, and picture in picture where the device supports it.
 - A small screen that keeps the channel playing while you change the settings.
+- A built-in VLC engine on Android for films and series, supporting most video and sound formats such as HEVC, AC3 and DTS.
+- A demo playlist of open films, so you can try the app before adding your subscription.
 - Open the stream in an external player such as VLC.
 
 **Recording and downloading (Windows and Android)**
@@ -203,9 +207,9 @@ Download the right file from the [releases page](../../releases/latest):
 
 | Your device | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | `Manara-Player-1.7.0-Setup.exe` |
-| Android phone or TV (5 or later) | `Manara-Player-1.7.0.apk` |
-| LG TV | `com.manara.tv_1.7.0_all.ipk`, needs developer mode |
+| Windows 10 or 11 (64-bit) | `Manara-Player-1.7.3-Setup.exe` |
+| Android phone or TV (5 or later) | `Manara-Player-1.7.3.apk` |
+| LG TV | `com.manara.tv_1.7.3_all.ipk`, needs developer mode |
 
 - **Windows:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
 - **Android:** allow installing from this source when the device asks.
@@ -224,4 +228,4 @@ Download the right file from the [releases page](../../releases/latest):
 
 ---
 
-<sub>© 2026 Ayman Alshayeb. The Windows version includes [FFmpeg](https://ffmpeg.org) as a separate program under the GNU GPL v3; its licence is installed with the app. Scores come from public ESPN data, and public sports schedules from epgshare01.online. All names and trademarks belong to their owners, and this project is not affiliated with them.</sub>
+<sub>© 2026 Ayman Alshayeb. The Windows version includes [FFmpeg](https://ffmpeg.org) as a separate program under the GNU GPL v3; its licence is installed with the app. The Android version includes [libVLC](https://www.videolan.org/vlc/libvlc.html) 3.7.8 by VideoLAN under the GNU LGPL v2.1; its licence is inside the app and its [source code](https://code.videolan.org/videolan/vlc-android) is published by VideoLAN. Scores come from public ESPN data, and public sports schedules from epgshare01.online. All names and trademarks belong to their owners, and this project is not affiliated with them.</sub>
