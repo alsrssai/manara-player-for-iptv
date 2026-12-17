@@ -107,6 +107,7 @@
 - **ويندوز:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
 - **أندرويد:** اسمح بالتثبيت من هذا المصدر عندما يطلب الجهاز.
 - **شاشات أندرويد وFire TV:** افتح تطبيق Downloader واكتب الرقم **`2698558`**، فينزل أحدث إصدار.
+- **تحديث أندرويد من GitHub:** [أضف منارة إلى Obtainium](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/alsrssai/manara-player-for-iptv)، وعند السؤال عن الملف اختر `Manara-Player.apk`.
 
 ## أسئلة شائعة
 
@@ -215,6 +216,7 @@ Download the right file from the [releases page](../../releases/latest):
 - **Windows:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
 - **Android:** allow installing from this source when the device asks.
 - **Android TV and Fire TV:** open the Downloader app and enter the code **`2698558`** to get the latest version.
+- **Android updates from GitHub:** [add Manara to Obtainium](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/alsrssai/manara-player-for-iptv), and pick `Manara-Player.apk` if it asks which file to use.
 
 ## Common questions
 
