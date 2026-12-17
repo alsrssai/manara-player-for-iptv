@@ -8,7 +8,7 @@
 
 **A multilingual player for your own subscriptions on Windows, Android and LG TVs**
 
-[تحميل آخر إصدار](../../releases/latest) · [English](#english)
+[تحميل آخر إصدار](../../releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9PFDV8J95MNR) · [English](#english)
 
 <img src="images/home.png" width="820" alt="Home screen">
 
@@ -104,7 +104,8 @@
 | جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.8.0.apk` |
 | شاشة LG | `com.manara.tv_1.8.0_all.ipk`، ويحتاج إلى وضع المطوّر |
 
-- **ويندوز:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
+- **ويندوز من المتجر:** [ثبّت منارة من متجر مايكروسوفت](https://apps.microsoft.com/detail/9PFDV8J95MNR)، دون تحذير «ناشر غير معروف»، والتحديثات تصل من المتجر. قد يصل الإصدار الجديد إليه بعد صفحة الإصدارات بأيام.
+- **ويندوز من هذه الصفحة:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
 - **أندرويد:** اسمح بالتثبيت من هذا المصدر عندما يطلب الجهاز.
 - **شاشات أندرويد وFire TV:** افتح تطبيق Downloader واكتب الرقم **`2698558`**، فينزل أحدث إصدار.
 - **تحديث أندرويد من GitHub:** [أضف منارة إلى Obtainium](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/alsrssai/manara-player-for-iptv)، وعند السؤال عن الملف اختر `Manara-Player.apk`.
@@ -213,7 +214,8 @@ Download the right file from the [releases page](../../releases/latest):
 | Android phone or TV (5 or later) | `Manara-Player-1.8.0.apk` |
 | LG TV | `com.manara.tv_1.8.0_all.ipk`, needs developer mode |
 
-- **Windows:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
+- **Windows from the Store:** [get Manara from the Microsoft Store](https://apps.microsoft.com/detail/9PFDV8J95MNR), with no "unknown publisher" warning and with updates through the Store. New versions may arrive there a few days after the releases page.
+- **Windows from this page:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
 - **Android:** allow installing from this source when the device asks.
 - **Android TV and Fire TV:** open the Downloader app and enter the code **`2698558`** to get the latest version.
 - **Android updates from GitHub:** [add Manara to Obtainium](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://github.com/alsrssai/manara-player-for-iptv), and pick `Manara-Player.apk` if it asks which file to use.
