@@ -122,6 +122,8 @@
 
 **وجدت خطأ؟** افتح بلاغاً في [Issues](../../issues)، ولا تكتب فيه بيانات اشتراكك.
 
+**أفادك منارة؟** نجمة ⭐ أعلى هذه الصفحة تساعد غيرك على الوصول إليه.
+
 </div>
 
 ---
@@ -231,6 +233,8 @@ Download the right file from the [releases page](../../releases/latest):
 **Why do some matches have no score?** Scores are available for certain competitions. Other events appear from your TV guide without a score.
 
 **Found a bug?** Open a report in [Issues](../../issues), and do not include your subscription details.
+
+**Find Manara useful?** A star ⭐ at the top of this page helps others find it.
 
 ---
 
