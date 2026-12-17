@@ -1,0 +1,515 @@
+{
+ "v": 1,
+ "updated": "2026-12-17",
+ "season": "2026-27",
+ "note": "Official broadcasters by competition and country, used only to suggest channels the user already has. [country, brands, last month, first month]",
+ "brands": {
+  "BEIN": "\\bbe ?in\\b(?!.*(?:movie|series|drama|gourmet|junior|news|premiere|box ?office))|بي ?[اإ]ن(?!.*(?:افلام|أفلام|مسلسل|اخبار|أخبار))",
+  "THMANYAH": "(?:^|[^a-z])tha?ma+n(?:i|y|iy|yy)a+h?(?![a-z])|(?:^|[^\\u0600-\\u06ff])ثماني[ةه](?![\\u0600-\\u06ff])",
+  "ONSPORT": "\\bon ?(?:time ?)?sports?\\b|(?:^|[^\\u0600-\\u06ff])[اأ]ون (?:تايم )?سبورت",
+  "ALKASS": "\\bal ?kass\\b|قنا[ةه] الك[اأ]س|^\\W*(?:\\w+\\W+)?الك[اأ]س(?: |$)",
+  "ADSPORT": "\\b(?:ad|abu ?dhabi) ?sports?\\b|[اأ]بو ?ظبي ?(?:ال)?رياضي|starz ?play",
+  "MBC": "\\bmbc ?action\\b|shahid.*(?:sport|event|ppv|live|copa|bundes|liga)|[اإ]م ?بي ?سي ?[اأ]كشن",
+  "DUBSPORT": "\\bdubai ?sports?\\b|دبي ?(?:ال)?رياضي",
+  "SHARSPORT": "\\bsharjah ?sports?\\b|الشارق[ةه] ?(?:ال)?رياضي",
+  "CRICLIFE": "cric ?life",
+  "SKYUK": "\\bsky ?sp(?:orts?)?\\b(?!.*(?:f1|golf|cricket|racing|tennis|nfl|darts|news|arena|nba))",
+  "SKYCRIC": "\\bsky ?sp(?:orts?)? ?(?:cricket|main)",
+  "SKYF1": "\\bsky ?sp(?:orts?)? ?f1",
+  "SKYTEN": "\\bsky ?sp(?:orts?)? ?tennis",
+  "SKYGOLF": "\\bsky ?sp(?:orts?)? ?golf",
+  "SKYNFL": "\\bsky ?sp(?:orts?)? ?nfl",
+  "SKYDARTS": "\\bsky ?sp(?:orts?)? ?(?:darts|arena|main|action|\\+)",
+  "SKYNBA": "\\bsky ?sp(?:orts?)? ?(?:nba|main|arena|action|mix|\\+)",
+  "SKYDE": "\\bsky ?(?:de ?)?(?:sport )?bundesliga|\\bsky ?sports? ?(?:top ?event|premier|mix|austria|\\d)",
+  "SKYIT": "\\bsky ?(?:sports? ?)?(?:calcio|uno|football|serie|max|arena|25\\d)|\\bsky ?sport ?\\d*\\b(?!.*(?:f1|moto|tennis|nba|golf|24))",
+  "TNT": "\\btnt ?sports?\\b",
+  "BBC": "\\bbbc ?(?:one|two|1|2|alba)\\b",
+  "ITV": "\\bitv ?[1-4]?\\b",
+  "PREMSPORT": "\\bpremier ?sports?\\b",
+  "CH5": "\\bchannel ?5\\b",
+  "DAZN": "\\bdazn\\b(?!.*(?:la ?liga|f1|moto|women))",
+  "L1PLUS": "\\bligue ?1 ?(?:\\+|plus)",
+  "CANAL": "\\bcanal ?(?:\\+|plus) ?(?:foot|sport|live|premier|360|top|uhd|4k|hd|$)",
+  "EUROSPORT": "\\beurosport\\b",
+  "MOVI": "^(?!.*campeones).*(?:(?:\\bm ?\\+|movistar).{0,8}(?:la ?liga|liga)|\\bla ?liga ?(?:tv|hd|\\d))",
+  "MOVICL": "(?:\\bm ?\\+|movistar)?.{0,6}liga de campeones|(?:\\bm ?\\+|movistar).{0,12}campeones",
+  "SPORTTV": "\\bsport ?tv ?\\+?\\d?",
+  "ZIGGO": "\\bziggo\\b",
+  "VIAPLAY": "\\bviaplay|\\bv ?sport|\\btv ?3 ?(?:sport|max|\\+)",
+  "PLAYSPORT": "\\bplay ?sports?\\b",
+  "TRT": "\\btrt ?(?:1|spor|tabii)\\b|\\btabii\\b",
+  "ARENA": "\\barena ?sport",
+  "SETANTA": "\\bsetanta",
+  "SUPERSPORT": "\\bsuper ?sport|\\bss ?(?:premier|football|psl|cricket|laliga|variety|grandstand)",
+  "COSMOTE": "\\bcosmote ?sport",
+  "BLUE": "\\bblue ?sport",
+  "ESPN": "\\bespn ?(?:2|u|news|deportes)?\\b(?!.*(?:\\bevent|ppv|\\+|plus))",
+  "ABC": "\\babc\\b",
+  "NBC": "\\bnbc(?: ?sn| ?sports? network)?\\b(?!.*(?:news|regional|boston|chicago|bay|california|philadelphia|washington))",
+  "USANET": "\\busa ?network",
+  "CBS": "\\bcbs\\b(?!.*(?:news|reality))",
+  "GOLAZO": "\\bgolazo|\\bcbs ?sports?",
+  "FOX": "\\bfox\\b(?!.*(?:news|business|weather|soul|movies|life))|\\bfs ?[12]\\b",
+  "TBS": "\\b(?:tbs|tru ?tv)\\b",
+  "TNTUS": "\\btnt\\b(?! ?sport)",
+  "NFLN": "\\bnfl ?(?:network|redzone|red zone)",
+  "NBATV": "\\bnba ?tv",
+  "MLBN": "\\bmlb ?network",
+  "NHLN": "\\bnhl ?network",
+  "TELEMUNDO": "\\btelemundo|\\buniverso\\b",
+  "TUDN": "\\btudn|\\bunimas|\\bunivision",
+  "WILLOW": "\\bwillow",
+  "PARAMOUNT": "\\bparamount ?\\+",
+  "FUBO": "\\bfubo",
+  "ONESOCCER": "\\bone ?soccer",
+  "STAR": "\\bstar ?sp(?:orts?)?\\b",
+  "SONY": "\\bsony ?(?:sports?|ten|six)|\\bten ?(?:sports?|[1-5])\\b",
+  "DDSPORT": "\\bdd ?(?:sports?|national)\\b",
+  "FOXCRIC": "\\bfox ?(?:cricket|sports? ?50[01])|\\bkayo",
+  "CH7": "\\b(?:channel ?)?7 ?(?:hd|sydney|melbourne|brisbane|mate|two)\\b|\\bchannel 7\\b",
+  "STAN": "\\bstan ?(?:sport|event)",
+  "PTV": "\\bptv ?sports?|\\ba ?sports?\\b|\\bten ?sports? pk",
+  "NZSKY": "\\bsky ?sports? ?(?:nz|[1-9])"
+ },
+ "rules": [
+  {
+   "s": "soccer",
+   "c": "روشن|\\bsaudi\\b|السعودي|خادم الحرمين",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "THMANYAH", "2031-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "المصري|\\begypt",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "ONSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الاماراتي|emirat\\w* pro|\\buae\\b|arabian gulf league",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "ADSPORT DUBSPORT SHARSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "ابطال افريقيا|الكونفدراليه|\\bcaf (?:champions|confederation)",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "BEIN ONSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "كاس ملك اسبانيا|copa del rey",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "MBC", "2027-07"],
+    ["US", "ESPN ABC", "2027-07"],
+    ["DE", "DAZN", "2027-07"],
+    ["IT", "DAZN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "ابطال اسيا|\\bafc champions",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "BEIN ALKASS", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الانجليزي|^(?:english )?premier league",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["UK", "SKYUK TNT", "2029-07"],
+    ["AR", "BEIN", "2028-07"],
+    ["US", "NBC USANET TELEMUNDO", "2027-07"],
+    ["CA", "FUBO", "2027-07"],
+    ["FR", "CANAL", "2027-07"],
+    ["DE", "SKYDE", "2027-07"],
+    ["AT", "SKYDE", "2027-07"],
+    ["IT", "SKYIT", "2027-07"],
+    ["ES", "DAZN", "2027-07"],
+    ["PT", "DAZN", "2027-07"],
+    ["TR", "BEIN", "2027-07"],
+    ["PL", "CANAL", "2027-07"],
+    ["IN", "STAR", "2027-07"],
+    ["AU", "STAN", "2027-07"],
+    ["SE", "VIAPLAY", "2027-07"],
+    ["NO", "VIAPLAY", "2027-07"],
+    ["DK", "VIAPLAY", "2027-07"],
+    ["FI", "VIAPLAY", "2027-07"],
+    ["ZA", "SUPERSPORT", "2027-07"],
+    ["AFR", "SUPERSPORT CANAL", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "كاس الاتحاد الانجليزي|\\bfa cup\\b",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات|scottish|welsh",
+   "h": [
+    ["UK", "TNT BBC", "2029-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "كاس الرابطه الانجليزيه|carabao|efl cup|english league cup",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["UK", "SKYUK", "2029-07"],
+    ["UK", "ITV", "2027-07"],
+    ["AR", "BEIN", "2027-07"],
+    ["FR", "CANAL", "2027-07"],
+    ["DE", "SKYDE", "2027-07"],
+    ["AT", "SKYDE", "2027-07"],
+    ["ES", "DAZN", "2027-07"],
+    ["PT", "DAZN", "2027-07"],
+    ["BE", "PLAYSPORT", "2027-07"],
+    ["ZA", "SUPERSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "english (?:league )?(?:championship|league one|league two)|^efl ",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["UK", "SKYUK", "2029-07"],
+    ["UK", "ITV", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "scottish prem",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["UK", "SKYUK PREMSPORT", "2029-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الاسباني|^(?:spanish )?la ?liga(?! 2)",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات|laliga 2|la liga 2|segunda",
+   "h": [
+    ["ES", "MOVI DAZN", "2027-07"],
+    ["AR", "BEIN", "2027-07"],
+    ["UK", "PREMSPORT", "2028-07"],
+    ["US", "ESPN ABC", "2027-07"],
+    ["FR", "BEIN", "2027-07"],
+    ["DE", "DAZN", "2027-07"],
+    ["AU", "BEIN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الايطالي|^(?:italian )?serie a\\b",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات|brazil|brasil|ecuador",
+   "h": [
+    ["IT", "DAZN SKYIT", "2029-07"],
+    ["AR", "ADSPORT", "2027-07"],
+    ["UK", "TNT DAZN", "2027-07"],
+    ["US", "GOLAZO PARAMOUNT", "2027-07"],
+    ["US", "TELEMUNDO", "2029-07"],
+    ["ES", "DAZN", "2027-07"],
+    ["FR", "DAZN", "2027-07"],
+    ["DE", "DAZN", "2027-07"],
+    ["AU", "BEIN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الالماني|^(?:german )?bundesliga$",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات|austria|2 ",
+   "h": [
+    ["DE", "SKYDE DAZN", "2027-07"],
+    ["AR", "MBC", "2027-07"],
+    ["AT", "SKYDE", "2027-07"],
+    ["UK", "SKYUK BBC", "2027-07"],
+    ["US", "USANET", "2027-07"],
+    ["CA", "DAZN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الفرنسي|^(?:french )?ligue 1\\b",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["FR", "L1PLUS", "2027-07"],
+    ["AR", "BEIN", "2027-07"],
+    ["UK", "L1PLUS", "2029-07"],
+    ["US", "BEIN", "2029-07"],
+    ["CA", "BEIN", "2027-07"],
+    ["DE", "DAZN", "2027-07"],
+    ["AT", "DAZN", "2027-07"],
+    ["BE", "DAZN", "2027-07"],
+    ["CH", "DAZN", "2027-07"],
+    ["ES", "DAZN", "2027-07"],
+    ["IT", "L1PLUS", "2027-07"],
+    ["TR", "BEIN", "2027-07"],
+    ["SE", "VIAPLAY", "2027-07"],
+    ["DK", "VIAPLAY", "2027-07"],
+    ["FI", "VIAPLAY", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "ligue 2",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["FR", "BEIN", "2029-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري التركي|turkish super",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["TR", "BEIN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "ابطال اوروبا|^uefa champions league",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "BEIN", "2027-07"],
+    ["UK", "TNT", "2027-07"],
+    ["UK", "PARAMOUNT", "2031-07", "2027-07"],
+    ["ES", "MOVICL", "2027-07"],
+    ["FR", "CANAL", "2027-07"],
+    ["DE", "DAZN", "2027-07"],
+    ["IT", "SKYIT", "2027-07"],
+    ["PT", "SPORTTV DAZN", "2027-07"],
+    ["NL", "ZIGGO", "2027-07"],
+    ["TR", "TRT", "2027-07"],
+    ["US", "GOLAZO PARAMOUNT TUDN DAZN", "2027-07"],
+    ["CA", "DAZN ONESOCCER", "2027-07"],
+    ["BE", "PLAYSPORT", "2027-07"],
+    ["AT", "SKYDE CANAL", "2027-07"],
+    ["CH", "BLUE", "2027-07"],
+    ["DK", "VIAPLAY", "2027-07"],
+    ["GR", "COSMOTE", "2027-07"],
+    ["IN", "SONY", "2027-07"],
+    ["AU", "STAN", "2027-07"],
+    ["LAT", "ESPN", "2027-07"],
+    ["ZA", "SUPERSPORT", "2027-07"],
+    ["AFR", "SUPERSPORT CANAL", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الاوروبي|المؤتمر الاوروبي|^uefa (?:europa|conference)",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["AR", "BEIN", "2027-07"],
+    ["UK", "TNT", "2027-07"],
+    ["UK", "SKYUK", "2031-07", "2027-07"],
+    ["FR", "CANAL", "2027-07"],
+    ["IT", "SKYIT", "2027-07"],
+    ["US", "GOLAZO PARAMOUNT TUDN", "2027-07"]
+   ]
+  },
+  {
+   "s": "soccer",
+   "c": "الدوري الهندي|indian super league",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["IN", "SONY", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "indian premier league|\\bipl\\b|women s premier league|\\bwpl\\b",
+   "h": [
+    ["IN", "STAR", "2027-07"],
+    ["UK", "SKYCRIC", "2027-12"],
+    ["US", "WILLOW", "2027-07"],
+    ["CA", "WILLOW", "2027-07"],
+    ["AR", "CRICLIFE", "2027-07"],
+    ["AU", "FOXCRIC", "2027-07"],
+    ["ZA", "SUPERSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "\\bicc\\b|world cup|champions trophy|world test",
+   "h": [
+    ["IN", "STAR", "2027-12"],
+    ["UK", "SKYCRIC", "2030-12"],
+    ["US", "WILLOW", "2027-12"],
+    ["CA", "WILLOW", "2027-12"],
+    ["ZA", "SUPERSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "(?:tour of|in) india\\b|ranji|vijay hazare|mushtaq ali|duleep|irani (?:cup|trophy)",
+   "h": [
+    ["IN", "STAR DDSPORT", "2028-03"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "big bash|\\bbbl\\b",
+   "h": [
+    ["AU", "FOXCRIC CH7", "2027-07"],
+    ["IN", "STAR", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "(?:tour of|in) australia\\b|\\bashes\\b",
+   "h": [
+    ["AU", "FOXCRIC CH7", "2027-07"],
+    ["IN", "STAR EUROSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "(?:tour of|in) south africa\\b",
+   "h": [
+    ["ZA", "SUPERSPORT", "2027-07"],
+    ["IN", "STAR EUROSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "(?:tour of|in) england\\b|the hundred|county championship|vitality blast",
+   "h": [
+    ["UK", "SKYCRIC", "2028-12"],
+    ["IN", "SONY", "2027-07"]
+   ]
+  },
+  {
+   "s": "cricket",
+   "c": "(?:tour of|in) (?:new zealand|sri lanka)\\b|asia cup",
+   "h": [
+    ["IN", "SONY", "2027-07"]
+   ]
+  },
+  {
+   "s": "basketball",
+   "c": "\\bnba\\b(?!.*(?:g league|summer))",
+   "x": "wnba",
+   "h": [
+    ["US", "ESPN ABC NBC NBATV", "2036-07"],
+    ["AR", "BEIN", "2027-07"],
+    ["UK", "SKYNBA", "2027-07"]
+   ]
+  },
+  {
+   "s": "football",
+   "c": "\\bnfl\\b",
+   "h": [
+    ["US", "CBS FOX NBC ABC ESPN NFLN", "2033-03"],
+    ["UK", "SKYNFL CH5", "2028-03"]
+   ]
+  },
+  {
+   "s": "football",
+   "c": "للجامعات|college|ncaa",
+   "h": [
+    ["US", "ESPN ABC CBS FOX NBC", "2027-07"]
+   ]
+  },
+  {
+   "s": "hockey",
+   "c": "\\bnhl\\b",
+   "h": [
+    ["US", "ESPN ABC TNTUS NHLN", "2028-07"],
+    ["UK", "PREMSPORT", "2027-07"]
+   ]
+  },
+  {
+   "s": "baseball",
+   "c": "\\bmlb\\b",
+   "h": [
+    ["US", "FOX TBS ESPN MLBN", "2028-12"],
+    ["UK", "TNT", "2027-07"]
+   ]
+  },
+  {
+   "s": "tennis",
+   "c": "wimbledon",
+   "h": [
+    ["UK", "BBC", "2033-12"]
+   ]
+  },
+  {
+   "s": "tennis",
+   "c": "\\bus open\\b",
+   "h": [
+    ["UK", "SKYTEN", "2030-12"],
+    ["US", "ESPN", "2027-07"]
+   ]
+  },
+  {
+   "s": "tennis",
+   "c": "australian open",
+   "h": [
+    ["UK", "TNT", "2031-12"]
+   ]
+  },
+  {
+   "s": "tennis",
+   "c": "\\bwta\\b",
+   "h": [
+    ["AR", "BEIN", "2031-12"],
+    ["TR", "BEIN", "2031-12"],
+    ["UK", "SKYTEN", "2028-12"]
+   ]
+  },
+  {
+   "s": "tennis",
+   "c": "\\batp\\b",
+   "h": [
+    ["UK", "SKYTEN", "2028-12"]
+   ]
+  },
+  {
+   "s": "racing",
+   "c": "فورمولا 1|formula 1|\\bf1\\b",
+   "h": [
+    ["AR", "BEIN", "2033-12"],
+    ["TR", "BEIN", "2033-12"],
+    ["UK", "SKYF1", "2034-12"]
+   ]
+  },
+  {
+   "s": "mma",
+   "c": "\\bufc\\b",
+   "h": [
+    ["US", "CBS PARAMOUNT", "2032-12"]
+   ]
+  },
+  {
+   "s": "golf",
+   "c": "\\bpga\\b|the open|ryder cup|masters",
+   "h": [
+    ["UK", "SKYGOLF", "2027-07"]
+   ]
+  },
+  {
+   "s": "rugby",
+   "c": "six nations",
+   "h": [
+    ["UK", "BBC ITV", "2029-07"]
+   ]
+  },
+  {
+   "s": "rugby",
+   "c": "premiership|gallagher prem",
+   "x": "women|ladies|feminin|femenin|frauen|سيدات",
+   "h": [
+    ["UK", "TNT", "2031-07"]
+   ]
+  }
+ ]
+}
