@@ -100,9 +100,10 @@
 
 | جهازك | الملف |
 |---|---|
-| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.8.0-Setup.exe` |
-| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.8.0.apk` |
-| شاشة LG | `com.manara.tv_1.8.0_all.ipk`، ويحتاج إلى وضع المطوّر |
+| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.9.0-Setup.exe` |
+| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.9.0.apk` |
+| شاشة LG | `com.manara.tv_1.9.0_all.ipk`، ويحتاج إلى وضع المطوّر |
+| دليل المستخدم بالعربي والإنجليزي | [`Manara-Guide-1.9.0-AR-EN.pdf`](https://github.com/alsrssai/manara-player-for-iptv/releases/latest/download/Manara-Guide-1.9.0-AR-EN.pdf) |
 
 - **ويندوز من المتجر:** [ثبّت منارة من متجر مايكروسوفت](https://apps.microsoft.com/detail/9PFDV8J95MNR)، دون تحذير «ناشر غير معروف»، والتحديثات تصل من المتجر. قد يصل الإصدار الجديد إليه بعد صفحة الإصدارات بأيام.
 - **ويندوز من هذه الصفحة:** قد يظهر تحذير «ناشر غير معروف»، لأن المثبّت لا يحمل شهادة توقيع تجارية. تأكد أنك نزّلته من هذه الصفحة.
@@ -212,9 +213,10 @@ Download the right file from the [releases page](../../releases/latest):
 
 | Your device | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | `Manara-Player-1.8.0-Setup.exe` |
-| Android phone or TV (5 or later) | `Manara-Player-1.8.0.apk` |
-| LG TV | `com.manara.tv_1.8.0_all.ipk`, needs developer mode |
+| Windows 10 or 11 (64-bit) | `Manara-Player-1.9.0-Setup.exe` |
+| Android phone or TV (5 or later) | `Manara-Player-1.9.0.apk` |
+| LG TV | `com.manara.tv_1.9.0_all.ipk`, needs developer mode |
+| User guide (Arabic and English) | [`Manara-Guide-1.9.0-AR-EN.pdf`](https://github.com/alsrssai/manara-player-for-iptv/releases/latest/download/Manara-Guide-1.9.0-AR-EN.pdf) |
 
 - **Windows from the Store:** [get Manara from the Microsoft Store](https://apps.microsoft.com/detail/9PFDV8J95MNR), with no "unknown publisher" warning and with updates through the Store. New versions may arrive there a few days after the releases page.
 - **Windows from this page:** an "unknown publisher" warning may appear, because the installer has no commercial signing certificate. Make sure you downloaded it from this page.
