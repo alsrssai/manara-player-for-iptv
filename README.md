@@ -57,6 +57,7 @@
 - Xtream Codes، ورابط M3U، وملف M3U، وبورتال MAC ‏(Stalker).
 - أكثر من اشتراك معاً، مع زر لعرض اشتراك واحد أو الكل.
 - تاريخ انتهاء الاشتراك وعدد الاتصالات إذا أرسلهما المزوّد.
+- فحص جودة الاشتراك: سرعة رد الخادم، ونسبة القنوات التي تعمل، وسرعة التنزيل.
 
 **المشاهدة**
 - دليل برامج، وإعادة مشاهدة ما فات للقنوات التي تدعم الأرشيف.
@@ -67,6 +68,8 @@
 - محرّك VLC مدمج على أندرويد للأفلام والمسلسلات، يدعم معظم صيغ الفيديو والصوت مثل HEVC وAC3 وDTS.
 - قائمة تجريبية من أفلام مفتوحة، لتجرّب البرنامج قبل إضافة اشتراكك.
 - فتح البث في مشغّل خارجي مثل VLC.
+- دمج نسخ القناة الواحدة (HD وFHD و4K) في سطر واحد، واختيار النسخة أثناء التشغيل.
+- البحث بالصوت على أندرويد من الميكروفون أو زر الريموت.
 
 **التسجيل والتنزيل (ويندوز وأندرويد)**
 - تسجيل البث المباشر. على ويندوز تختار TS أو MP4 أو MKV أو MP3.
@@ -75,7 +78,8 @@
 
 **التنظيم والخصوصية**
 - مفضلة، وتذكيرات، وتوصيات من مشاهداتك.
-- رقم سري لقفل المجموعات.
+- رقم سري لقفل المجموعات، ومفتاح لإخفاء محتوى البالغين (مطفأ في البداية).
+- إحصائيات المشاهدة، محفوظة على جهازك فقط.
 - نسخة احتياطية لإعداداتك.
 - اشتراكاتك تُحفظ على جهازك. يتصل البرنامج بمواقع أخرى لجلب النتائج والجداول العامة والترجمة، دون إرسال بيانات اشتراكك إليها.
 - تحديثات موقّعة على ويندوز: يرفض البرنامج أي تحديث معدَّل.
@@ -100,9 +104,9 @@
 
 | جهازك | الملف |
 |---|---|
-| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.9.2-Setup.exe` |
-| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.9.2.apk` |
-| شاشة LG | `com.manara.tv_1.9.2_all.ipk`، ويحتاج إلى وضع المطوّر |
+| ويندوز 10 أو 11 ‏(64-bit) | `Manara-Player-1.9.4-Setup.exe` |
+| جوال أو تلفزيون أندرويد (5 أو أحدث) | `Manara-Player-1.9.4.apk` |
+| شاشة LG | `com.manara.tv_1.9.4_all.ipk`، ويحتاج إلى وضع المطوّر |
 | دليل المستخدم بالعربي والإنجليزي | [`Manara-Guide-1.9.0-AR-EN.pdf`](https://github.com/alsrssai/manara-player-for-iptv/releases/download/v1.9.0/Manara-Guide-1.9.0-AR-EN.pdf) |
 
 - **ويندوز من المتجر:** [ثبّت منارة من متجر مايكروسوفت](https://apps.microsoft.com/detail/9PFDV8J95MNR)، دون تحذير «ناشر غير معروف»، والتحديثات تصل من المتجر. قد يصل الإصدار الجديد إليه بعد صفحة الإصدارات بأيام.
@@ -172,6 +176,7 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 - Xtream Codes, M3U link, M3U file and MAC portal (Stalker).
 - Several subscriptions together, with a button to view one or all of them.
 - Expiry date and number of connections, if the provider sends them.
+- A subscription quality check: server response time, share of working channels, and download speed.
 
 **Watching**
 - TV guide, and catch-up for channels that support an archive.
@@ -182,6 +187,8 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 - A built-in VLC engine on Android for films and series, supporting most video and sound formats such as HEVC, AC3 and DTS.
 - A demo playlist of open films, so you can try the app before adding your subscription.
 - Open the stream in an external player such as VLC.
+- The HD, FHD and 4K copies of a channel merged into one row, with the copy chosen while it plays.
+- Voice search on Android from the mic button or the remote.
 
 **Recording and downloading (Windows and Android)**
 - Record live streams. On Windows you can choose TS, MP4, MKV or MP3.
@@ -190,7 +197,8 @@ From the cinematic one to "Guide first", "Mosaic" and "Stage". All have the same
 
 **Organisation and privacy**
 - Favourites, reminders, and recommendations from what you watch.
-- A PIN to lock groups.
+- A PIN to lock groups, and a switch to hide adult content (off by default).
+- Watching statistics, kept on your device only.
 - A backup of your settings.
 - Your subscriptions are stored on your device. The app contacts other sites for scores, public schedules and translation, without sending them your subscription details.
 - Signed updates on Windows: the app refuses any update that has been altered.
@@ -213,9 +221,9 @@ Download the right file from the [releases page](../../releases/latest):
 
 | Your device | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | `Manara-Player-1.9.2-Setup.exe` |
-| Android phone or TV (5 or later) | `Manara-Player-1.9.2.apk` |
-| LG TV | `com.manara.tv_1.9.2_all.ipk`, needs developer mode |
+| Windows 10 or 11 (64-bit) | `Manara-Player-1.9.4-Setup.exe` |
+| Android phone or TV (5 or later) | `Manara-Player-1.9.4.apk` |
+| LG TV | `com.manara.tv_1.9.4_all.ipk`, needs developer mode |
 | User guide (Arabic and English) | [`Manara-Guide-1.9.0-AR-EN.pdf`](https://github.com/alsrssai/manara-player-for-iptv/releases/download/v1.9.0/Manara-Guide-1.9.0-AR-EN.pdf) |
 
 - **Windows from the Store:** [get Manara from the Microsoft Store](https://apps.microsoft.com/detail/9PFDV8J95MNR), with no "unknown publisher" warning and with updates through the Store. New versions may arrive there a few days after the releases page.
