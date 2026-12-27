@@ -1,0 +1,37 @@
+name: Checks
+# Read-only checks. This workflow never publishes, uploads or edits anything.
+on:
+  push:
+    paths: [rights.json, '.github/**']
+  pull_request:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to check, for example v2.2.1 (empty = latest)
+        required: false
+permissions:
+  contents: read
+jobs:
+  rights:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/check-rights.js rights.json
+  release:
+    if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full aapt apksigner
+      - name: Download and check the release files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          [ -n "$TAG" ] || TAG=$(gh release view --json tagName -q .tagName)
+          mkdir "$RUNNER_TEMP/rel"
+          gh release download "$TAG" --dir "$RUNNER_TEMP/rel"
+          bash .github/scripts/verify-release.sh "$RUNNER_TEMP/rel" "${TAG#v}"
